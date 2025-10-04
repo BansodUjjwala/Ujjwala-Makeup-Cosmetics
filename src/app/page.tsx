@@ -50,13 +50,15 @@ export default function Home() {
               <Card className="overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                 <CardContent className="p-0">
                   <div className="relative aspect-square">
-                    <Image
-                      src={category.image.url}
-                      alt={category.image.alt}
-                      fill
-                      className="object-cover transition-transform duration-300 group-hover:scale-105"
-                      data-ai-hint={category.image.aiHint}
-                    />
+                    {category.image?.imageUrl && (
+                      <Image
+                        src={category.image.imageUrl}
+                        alt={category.image.description || category.name}
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        data-ai-hint={category.image.imageHint}
+                      />
+                    )}
                   </div>
                   <div className="p-4 bg-card">
                     <h3 className="font-headline text-center text-lg">{category.name}</h3>
@@ -108,7 +110,7 @@ export default function Home() {
                     <Card className="h-full">
                       <CardHeader className="items-center text-center">
                         <Avatar className="w-20 h-20 mb-4">
-                          <AvatarImage src={review.avatar.url} alt={review.avatar.alt} data-ai-hint={review.avatar.aiHint} />
+                          <AvatarImage src={review.avatar.imageUrl} alt={review.avatar.description} data-ai-hint={review.avatar.imageHint} />
                           <AvatarFallback>{review.author.charAt(0)}</AvatarFallback>
                         </Avatar>
                         <CardTitle className="font-headline text-xl">{review.author}</CardTitle>
