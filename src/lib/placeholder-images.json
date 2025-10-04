@@ -1,3 +1,130 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-banner-1",
+      "description": "Elegant makeup display on a soft pink background.",
+      "imageUrl": "https://images.unsplash.com/photo-1544838673-1a1acb7e049d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWtldXAlMjBjb3NtZXRpY3N8ZW58MHx8fHwxNzU5NTk5MDY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup cosmetics"
+    },
+    {
+      "id": "category-lipstick",
+      "description": "A collection of different shades of lipsticks.",
+      "imageUrl": "https://images.unsplash.com/photo-1626925055318-d0edf2254468?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaXBzdGljayUyMGNvbGxlY3Rpb258ZW58MHx8fHwxNzU5NTk5MDY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lipstick collection"
+    },
+    {
+      "id": "category-skincare",
+      "description": "Skincare bottles and jars neatly arranged.",
+      "imageUrl": "https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxza2luY2FyZSUyMHByb2R1Y3RzfGVufDB8fHx8MTc1OTUyNTc3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skincare products"
+    },
+    {
+      "id": "category-haircare",
+      "description": "Haircare products with a nature-inspired background.",
+      "imageUrl": "https://images.unsplash.com/photo-1750085894110-b2e2f11d5e8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFpcmNhcmUlMjBib3R0bGVzfGVufDB8fHx8MTc1OTU5OTA2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "haircare bottles"
+    },
+    {
+      "id": "category-perfumes",
+      "description": "An elegant perfume bottle.",
+      "imageUrl": "https://images.unsplash.com/photo-1708486855543-6010a133280f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyZnVtZSUyMGJvdHRsZXxlbnwwfHx8fDE3NTk1MzQyNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfume bottle"
+    },
+    {
+      "id": "product-lipstick-1",
+      "description": "A vibrant red lipstick.",
+      "imageUrl": "https://images.unsplash.com/photo-1587313512268-a3b47aa30166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZWQlMjBsaXBzdGlja3xlbnwwfHx8fDE3NTk1MjM3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red lipstick"
+    },
+    {
+      "id": "product-lipstick-2",
+      "description": "A tube of red lipstick.",
+      "imageUrl": "https://images.unsplash.com/photo-1583746430595-8332fa43781c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXBzdGljayUyMHR1YmV8ZW58MHx8fHwxNzU5NTg3NzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lipstick tube"
+    },
+    {
+      "id": "product-foundation-1",
+      "description": "A bottle of liquid foundation.",
+      "imageUrl": "https://images.unsplash.com/photo-1560879311-370fd4561a0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmb3VuZGF0aW9uJTIwYm90dGxlfGVufDB8fHx8MTc1OTU1MTkzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "foundation bottle"
+    },
+    {
+      "id": "product-eyeshadow-1",
+      "description": "An eyeshadow palette with various colors.",
+      "imageUrl": "https://images.unsplash.com/photo-1596704017254-9b121068fb31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxleWVzaGFkb3clMjBwYWxldHRlfGVufDB8fHx8MTc1OTUxMTI3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eyeshadow palette"
+    },
+    {
+      "id": "product-serum-1",
+      "description": "A dropper bottle of face serum.",
+      "imageUrl": "https://images.unsplash.com/photo-1600428877878-1a0fd85beda8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYWNlJTIwc2VydW18ZW58MHx8fHwxNzU5NTYwMTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "face serum"
+    },
+    {
+      "id": "product-shampoo-1",
+      "description": "A bottle of shampoo.",
+      "imageUrl": "https://images.unsplash.com/photo-1700709678035-b6606373aa52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaGFtcG9vJTIwYm90dGxlfGVufDB8fHx8MTc1OTU1NjUxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shampoo bottle"
+    },
+    {
+      "id": "product-perfume-1",
+      "description": "A luxury perfume bottle.",
+      "imageUrl": "https://images.unsplash.com/photo-1739190940453-20900e9d18fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsdXh1cnklMjBwZXJmdW1lfGVufDB8fHx8MTc1OTUxMzg3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury perfume"
+    },
+    {
+      "id": "product-blush-1",
+      "description": "A compact of pink blush.",
+      "imageUrl": "https://images.unsplash.com/photo-1664959784184-795fcc1cffcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxibHVzaCUyMGNvbXBhY3R8ZW58MHx8fHwxNzU5NTk5MDY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blush compact"
+    },
+    {
+      "id": "product-moisturizer-1",
+      "description": "A jar of face moisturizer.",
+      "imageUrl": "https://images.unsplash.com/photo-1580870069867-74c57ee1bb07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYWNlJTIwY3JlYW18ZW58MHx8fHwxNzU5NTExMjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "face cream"
+    },
+    {
+      "id": "product-conditioner-1",
+      "description": "A bottle of hair conditioner.",
+      "imageUrl": "https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFpciUyMGNvbmRpdGlvbmVyfGVufDB8fHx8MTc1OTUxNjI5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hair conditioner"
+    },
+    {
+      "id": "product-mascara-1",
+      "description": "A wand of black mascara.",
+      "imageUrl": "https://images.unsplash.com/photo-1702860180445-0b625bd154c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXNjYXJhJTIwd2FuZHxlbnwwfHx8fDE3NTk1ODc3MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mascara wand"
+    },
+    {
+      "id": "product-cleanser-1",
+      "description": "A bottle of facial cleanser.",
+      "imageUrl": "https://images.unsplash.com/photo-1556228994-efb7c88fa0f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYWNpYWwlMjBjbGVhbnNlcnxlbnwwfHx8fDE3NTk1MjU3ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "facial cleanser"
+    },
+    {
+      "id": "product-fragrance-1",
+      "description": "A bottle of unisex fragrance.",
+      "imageUrl": "https://images.unsplash.com/photo-1732870063379-bbaf8a595cbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnJhZ3JhbmNlJTIwYm90dGxlfGVufDB8fHx8MTc1OTU5OTA2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fragrance bottle"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar for a customer review.",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1OTUyMDY3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar for a customer review.",
+      "imageUrl": "https://images.unsplash.com/photo-1607529378676-a20456ee2f6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc1OTU0MTgzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar for a customer review.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzU5NTU5OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman face"
+    }
+  ]
 }
