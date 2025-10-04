@@ -71,10 +71,7 @@ export default function Header() {
             </SheetContent>
           </Sheet>
 
-          <Link href="/" className="hidden md:block text-2xl font-headline">
-            Ujjwala MakeUp & Cosmetics
-          </Link>
-           <Link href="/" className="md:hidden text-2xl font-headline">
+          <Link href="/" className="text-2xl font-headline">
             UMC
           </Link>
         </div>
