@@ -1,0 +1,101 @@
+OrderID,Date,CustomerID,CustomerName,ProductID,ProductName,Category,Price,Quantity,TotalSale
+ORD-101,2023-01-05,usr_1,Priya Sharma,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,1,24.99
+ORD-102,2023-01-06,usr_2,Ananya Reddy,prod_004,Hydra-Boost Face Serum,Skincare,55.00,2,110.00
+ORD-103,2023-01-07,usr_3,Sana Khan,prod_007,Rose Petal Blush,Makeup,30.00,1,30.00
+ORD-104,2023-01-08,usr_4,Riya Singh,prod_010,Sky High Mascara,Makeup,26.00,3,78.00
+ORD-105,2023-01-09,usr_5,Neha Gupta,prod_002,Glow Up Foundation,Makeup,39.99,1,39.99
+ORD-106,2023-01-10,usr_6,Aarav Patel,prod_005,Silk & Shine Shampoo,Haircare,28.00,2,56.00
+ORD-107,2023-01-11,usr_7,Mira Desai,prod_008,Dream Cream Moisturizer,Skincare,48.00,1,48.00
+ORD-108,2023-01-12,usr_1,Priya Sharma,prod_011,Gentle Jelly Cleanser,Skincare,22.00,1,22.00
+ORD-109,2023-01-13,usr_2,Ananya Reddy,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-110,2023-01-14,usr_3,Sana Khan,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-111,2023-01-15,usr_4,Riya Singh,prod_009,Repair & Restore Conditioner,Haircare,32.00,2,64.00
+ORD-112,2023-01-16,usr_5,Neha Gupta,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-113,2023-01-17,usr_6,Aarav Patel,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,1,24.99
+ORD-114,2023-01-18,usr_7,Mira Desai,prod_004,Hydra-Boost Face Serum,Skincare,55.00,1,55.00
+ORD-115,2023-01-19,usr_1,Priya Sharma,prod_002,Glow Up Foundation,Makeup,39.99,2,79.98
+ORD-116,2023-01-20,usr_2,Ananya Reddy,prod_007,Rose Petal Blush,Makeup,30.00,1,30.00
+ORD-117,2023-01-21,usr_3,Sana Khan,prod_010,Sky High Mascara,Makeup,26.00,1,26.00
+ORD-118,2023-01-22,usr_4,Riya Singh,prod_005,Silk & Shine Shampoo,Haircare,28.00,1,28.00
+ORD-119,2023-01-23,usr_5,Neha Gupta,prod_008,Dream Cream Moisturizer,Skincare,48.00,2,96.00
+ORD-120,2023-01-24,usr_6,Aarav Patel,prod_011,Gentle Jelly Cleanser,Skincare,22.00,3,66.00
+ORD-121,2023-02-01,usr_7,Mira Desai,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-122,2023-02-02,usr_1,Priya Sharma,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-123,2023-02-03,usr_2,Ananya Reddy,prod_009,Repair & Restore Conditioner,Haircare,32.00,1,32.00
+ORD-124,2023-02-04,usr_3,Sana Khan,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-125,2023-02-05,usr_4,Riya Singh,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,2,49.98
+ORD-126,2023-02-06,usr_5,Neha Gupta,prod_004,Hydra-Boost Face Serum,Skincare,55.00,1,55.00
+ORD-127,2023-02-07,usr_6,Aarav Patel,prod_007,Rose Petal Blush,Makeup,30.00,1,30.00
+ORD-128,2023-02-08,usr_7,Mira Desai,prod_010,Sky High Mascara,Makeup,26.00,2,52.00
+ORD-129,2023-02-09,usr_1,Priya Sharma,prod_002,Glow Up Foundation,Makeup,39.99,1,39.99
+ORD-130,2023-02-10,usr_2,Ananya Reddy,prod_005,Silk & Shine Shampoo,Haircare,28.00,1,28.00
+ORD-131,2023-02-11,usr_3,Sana Khan,prod_008,Dream Cream Moisturizer,Skincare,48.00,1,48.00
+ORD-132,2023-02-12,usr_4,Riya Singh,prod_011,Gentle Jelly Cleanser,Skincare,22.00,2,44.00
+ORD-133,2023-02-13,usr_5,Neha Gupta,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-134,2023-02-14,usr_6,Aarav Patel,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-135,2023-02-15,usr_7,Mira Desai,prod_009,Repair & Restore Conditioner,Haircare,32.00,1,32.00
+ORD-136,2023-02-16,usr_1,Priya Sharma,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-137,2023-02-17,usr_2,Ananya Reddy,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,3,74.97
+ORD-138,2023-02-18,usr_3,Sana Khan,prod_004,Hydra-Boost Face Serum,Skincare,55.00,1,55.00
+ORD-139,2023-02-19,usr_4,Riya Singh,prod_007,Rose Petal Blush,Makeup,30.00,2,60.00
+ORD-140,2023-02-20,usr_5,Neha Gupta,prod_010,Sky High Mascara,Makeup,26.00,1,26.00
+ORD-141,2023-03-01,usr_6,Aarav Patel,prod_002,Glow Up Foundation,Makeup,39.99,1,39.99
+ORD-142,2023-03-02,usr_7,Mira Desai,prod_005,Silk & Shine Shampoo,Haircare,28.00,2,56.00
+ORD-143,2023-03-03,usr_1,Priya Sharma,prod_008,Dream Cream Moisturizer,Skincare,48.00,1,48.00
+ORD-144,2023-03-04,usr_2,Ananya Reddy,prod_011,Gentle Jelly Cleanser,Skincare,22.00,1,22.00
+ORD-145,2023-03-05,usr_3,Sana Khan,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-146,2023-03-06,usr_4,Riya Singh,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-147,2023-03-07,usr_5,Neha Gupta,prod_009,Repair & Restore Conditioner,Haircare,32.00,1,32.00
+ORD-148,2023-03-08,usr_6,Aarav Patel,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-149,2023-03-09,usr_7,Mira Desai,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,1,24.99
+ORD-150,2023-03-10,usr_1,Priya Sharma,prod_004,Hydra-Boost Face Serum,Skincare,55.00,2,110.00
+ORD-151,2023-03-11,usr_2,Ananya Reddy,prod_002,Glow Up Foundation,Makeup,39.99,1,39.99
+ORD-152,2023-03-12,usr_3,Sana Khan,prod_007,Rose Petal Blush,Makeup,30.00,1,30.00
+ORD-153,2023-03-13,usr_4,Riya Singh,prod_010,Sky High Mascara,Makeup,26.00,3,78.00
+ORD-154,2023-03-14,usr_5,Neha Gupta,prod_005,Silk & Shine Shampoo,Haircare,28.00,1,28.00
+ORD-155,2023-03-15,usr_6,Aarav Patel,prod_008,Dream Cream Moisturizer,Skincare,48.00,2,96.00
+ORD-156,2023-03-16,usr_7,Mira Desai,prod_011,Gentle Jelly Cleanser,Skincare,22.00,1,22.00
+ORD-157,2023-03-17,usr_1,Priya Sharma,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-158,2023-03-18,usr_2,Ananya Reddy,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-159,2023-03-19,usr_3,Sana Khan,prod_009,Repair & Restore Conditioner,Haircare,32.00,2,64.00
+ORD-160,2023-03-20,usr_4,Riya Singh,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-161,2023-03-21,usr_5,Neha Gupta,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,1,24.99
+ORD-162,2023-03-22,usr_6,Aarav Patel,prod_004,Hydra-Boost Face Serum,Skincare,55.00,1,55.00
+ORD-163,2023-03-23,usr_7,Mira Desai,prod_007,Rose Petal Blush,Makeup,30.00,1,30.00
+ORD-164,2023-03-24,usr_1,Priya Sharma,prod_010,Sky High Mascara,Makeup,26.00,1,26.00
+ORD-165,2023-03-25,usr_2,Ananya Reddy,prod_002,Glow Up Foundation,Makeup,39.99,2,79.98
+ORD-166,2023-03-26,usr_3,Sana Khan,prod_005,Silk & Shine Shampoo,Haircare,28.00,1,28.00
+ORD-167,2023-03-27,usr_4,Riya Singh,prod_008,Dream Cream Moisturizer,Skincare,48.00,1,48.00
+ORD-168,2023-03-28,usr_5,Neha Gupta,prod_011,Gentle Jelly Cleanser,Skincare,22.00,3,66.00
+ORD-169,2023-03-29,usr_6,Aarav Patel,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-170,2023-03-30,usr_7,Mira Desai,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-171,2023-04-01,usr_1,Priya Sharma,prod_009,Repair & Restore Conditioner,Haircare,32.00,1,32.00
+ORD-172,2023-04-02,usr_2,Ananya Reddy,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-173,2023-04-03,usr_3,Sana Khan,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,2,49.98
+ORD-174,2023-04-04,usr_4,Riya Singh,prod_004,Hydra-Boost Face Serum,Skincare,55.00,1,55.00
+ORD-175,2023-04-05,usr_5,Neha Gupta,prod_007,Rose Petal Blush,Makeup,30.00,1,30.00
+ORD-176,2023-04-06,usr_6,Aarav Patel,prod_010,Sky High Mascara,Makeup,26.00,2,52.00
+ORD-177,2023-04-07,usr_7,Mira Desai,prod_002,Glow Up Foundation,Makeup,39.99,1,39.99
+ORD-178,2023-04-08,usr_1,Priya Sharma,prod_005,Silk & Shine Shampoo,Haircare,28.00,1,28.00
+ORD-179,2023-04-09,usr_2,Ananya Reddy,prod_008,Dream Cream Moisturizer,Skincare,48.00,1,48.00
+ORD-180,2023-04-10,usr_3,Sana Khan,prod_011,Gentle Jelly Cleanser,Skincare,22.00,2,44.00
+ORD-181,2023-04-11,usr_4,Riya Singh,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-182,2023-04-12,usr_5,Neha Gupta,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-183,2023-04-13,usr_6,Aarav Patel,prod_009,Repair & Restore Conditioner,Haircare,32.00,1,32.00
+ORD-184,2023-04-14,usr_7,Mira Desai,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-185,2023-04-15,usr_1,Priya Sharma,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,3,74.97
+ORD-186,2023-04-16,usr_2,Ananya Reddy,prod_004,Hydra-Boost Face Serum,Skincare,55.00,1,55.00
+ORD-187,2023-04-17,usr_3,Sana Khan,prod_007,Rose Petal Blush,Makeup,30.00,2,60.00
+ORD-188,2023-04-18,usr_4,Riya Singh,prod_010,Sky High Mascara,Makeup,26.00,1,26.00
+ORD-189,2023-04-19,usr_5,Neha Gupta,prod_002,Glow Up Foundation,Makeup,39.99,1,39.99
+ORD-190,2023-04-20,usr_6,Aarav Patel,prod_005,Silk & Shine Shampoo,Haircare,28.00,2,56.00
+ORD-191,2023-04-21,usr_7,Mira Desai,prod_008,Dream Cream Moisturizer,Skincare,48.00,1,48.00
+ORD-192,2023-04-22,usr_1,Priya Sharma,prod_011,Gentle Jelly Cleanser,Skincare,22.00,1,22.00
+ORD-193,2023-04-23,usr_2,Ananya Reddy,prod_003,Sunset Eyeshadow Palette,Makeup,45.00,1,45.00
+ORD-194,2023-04-24,usr_3,Sana Khan,prod_006,Noir Élégant Perfume,Perfumes,120.00,1,120.00
+ORD-195,2023-04-25,usr_4,Riya Singh,prod_009,Repair & Restore Conditioner,Haircare,32.00,1,32.00
+ORD-196,2023-04-26,usr_5,Neha Gupta,prod_012,Ocean Breeze Fragrance,Perfumes,75.00,1,75.00
+ORD-197,2023-04-27,usr_6,Aarav Patel,prod_001,Velvet Kiss Lipstick,Lipsticks,24.99,1,24.99
+ORD-198,2023-04-28,usr_7,Mira Desai,prod_004,Hydra-Boost Face Serum,Skincare,55.00,2,110.00
+ORD-199,2023-04-29,usr_1,Priya Sharma,prod_007,Rose Petal Blush,Makeup,30.00,1,30.00
+ORD-200,2023-04-30,usr_2,Ananya Reddy,prod_010,Sky High Mascara,Makeup,26.00,3,78.00
